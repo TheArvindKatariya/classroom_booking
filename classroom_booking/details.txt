@@ -1,0 +1,39 @@
+Submitted by : 
+Arvind Katariya : 24ESKCS060 
+Abhay Kumar Sharma : 24ESKCS010
+
+
+# How to run these files? 
+=> move the directory "classroom_booking" to C:\xampp\htdocs
+=> open xampp control panel and then start Apache and MySQL and then click on admin button 
+=> now click on new and import the file "complete_database_setup.sql" from C:\xampp\htdocs\classroom_booking\scripts
+=> you will get the database named "classroom_booking" with tables "bookings , rooms and users "
+=> now paste " http://localhost/classroom_booking/index.html " on your browser
+=> you will now on the home page of our website
+=> now you can login as User with : username = user and password= user123 
+=> now you can login as admin with : username = admin and password= admin123 
+
+# Details of our Project: 
+
+==> Login Page:
+
+=> login as User with : username = user and password= user123
+=> login as admin with : username = admin and password= admin123 
+
+
+
+==> User Dashboard:
+
+=> Access all the features of booking in this page 
+=> View all the details of recent bookings in "My Bookings" section
+
+
+
+==> Admin Dashboard:
+
+=> You are allowed to "Approve" and "Reject" the booking requests of users 
+=> Manage users
+=> Manage "Rooms" / "Seminar Halls"
+=> View "Pending Bookings" and "All Bookings"
+
+
